@@ -18,7 +18,9 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 **todo...**
 
 ### Initial architecture
-High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
+Bubble Trouble Remastered will be a native cross platform application.
+
+The main alternative architecture considered was a web based application. This however was decided against due to a lack of experience in WebGL or other web based frameworks for game development. Web based would also mean that the application would need to be played online.
 
 ### What problem does the product solve?
 Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
@@ -46,7 +48,21 @@ The estimated cost of the project, presented as a range, and an indication of th
 
 ### Release plan
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.  
-**todo...**
+1. Week 7
+    * Base project setup (game loop etc)
+    * Wiki pages completed:
+        * Features and Functionality
+    * Wiki pages created:
+        * Issues and Bugs
+        * Ideas and Extensions
+        * List of Files
+        * Project Planning
+2. Week 8
+    * Wiki pages completed:
+        * Ideas and Extensions
+        * Project Planning
+3. Week 
+    * **TODO**
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
