@@ -1,18 +1,20 @@
 # Project Vision
 ### Executive Summary
-...
+Our vision is to create a faithful re-mastering of the classic Miniclip game Bubble Trouble (See: https://www.miniclip.com/games/bubble-trouble/en/). Bubble Trouble Remastered will be a light casual 2D bubble shooter type game that aims to entertain casual gamers of all ages.
 
 ### Team Makeup and Resources
 ...
 
 ### Problem
-The business problem that is being addressed and the value to your organization of doing so.
+Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
+
+The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
 
 ### Initial architecture
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
 
 ### Scope/initial requirements
-A summary of the scope, potentially including a list of the major stakeholder goals to be addressed.
+Bubble Trouble is a 2D bubble shooter type game. You and optionally one other play have to shoot randomly spawning bubbles and upon being shot will split into two more bubbles and so on until the bubble is gone. If a bubble hits a player they lose. The aim is to get as many points and last as long as possible.
 - Two or 1 player
 - Controller mapping ability
 - Customisable avatar
@@ -20,6 +22,7 @@ A summary of the scope, potentially including a list of the major stakeholder go
 - New graphics & sounds
 - Local Multiplayer
 - Player can save or play with someone online (wish list feature)
+- Cross-platform
 
 ### Use Case Diagram
     UI Model
