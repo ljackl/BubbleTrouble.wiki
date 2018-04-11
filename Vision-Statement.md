@@ -78,7 +78,9 @@ A list of the critical project risks, mitigation strategies, and contingency pla
 | Clashes with other classes   | 30%        | Ensure communication and organization across whole team |
 
 ### Software development process
-WaterFall Process - Sarah will do 
+The software development we have chosen to go with is a Waterfall Model, as we are making a game the development process is altered slightly but this proves the most advantageous approach to take for our solution and is going to show the least risks meetings wise.
+
+![GDLC](https://media.licdn.com/dms/image/C4E12AQFG9bg6HreiCw/article-inline_image-shrink_1500_2232/0?e=2122628400&v=beta&t=HOdWpSR6EZuxpSczWQoynV4VfhkemDpzYnJi0hm7eFQ)
 
 ### Communication Plan & Project Tools
 **Communication Tools**
