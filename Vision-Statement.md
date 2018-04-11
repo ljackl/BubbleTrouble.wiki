@@ -2,17 +2,7 @@
 ### Executive Summary
 Our vision is to create a faithful re-mastering of the classic Miniclip game Bubble Trouble (See: https://www.miniclip.com/games/bubble-trouble/en/). Bubble Trouble Remastered will be a light casual 2D bubble shooter type game that aims to entertain casual gamers of all ages.
 
-### Team Makeup and Resources
-...
-
-### Problem
-Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
-
-The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
-
-### Initial architecture
-High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
-
+## The Product
 ### Scope/initial requirements
 Bubble Trouble is a 2D bubble shooter type game. You and optionally one other play have to shoot randomly spawning bubbles and upon being shot will split into two more bubbles and so on until the bubble is gone. If a bubble hits a player they lose. The aim is to get as many points and last as long as possible.
 - Two or 1 player
@@ -25,9 +15,26 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 - Cross-platform
 
 ### Use Case Diagram
-    UI Model
-    >goes here
-    
+
+### Initial architecture
+High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
+
+### Targeted Problem
+Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
+
+The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
+
+### Assumptions
+...
+
+## The Project
+### Team Makeup and Resources
+| Name               | Number    | Role          | Hours Per Week |
+| :----------------- |:---------:| ------------: | :------------: |
+| Patrick Kelley     | 101082724 | Team member   | 00:00          |
+| Sarah Howarth      | 101265321 | Product Owner | 00:00          |
+| Jack Howarth-Green | 101105692 | Team member   | 00:00          |
+
 ### Cost estimation & Funding strategy
 The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.
 
@@ -37,12 +44,9 @@ The project schedule showing number of iterations, their durations, and expected
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
 
-Software development process
+### Software development process
 An indication of the process being followed (if applicable).
-Communication Plan
 
-
-
-d.     escalation procedures?
-e.      governance strategy?
+### Communication Plan
+...
 
