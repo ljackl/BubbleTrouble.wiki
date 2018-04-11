@@ -7,7 +7,7 @@ Our vision is to create a faithful re-mastering of the classic Miniclip game Bub
 Bubble Trouble is a 2D bubble shooter type game. You and optionally one other play have to shoot randomly spawning bubbles and upon being shot will split into two more bubbles and so on until the bubble is gone. If a bubble hits a player they lose. The aim is to get as many points and last as long as possible.
 - Two or 1 player
 - Controller mapping ability
-- Customisable avatar
+- Avatar customization 
 - High score saving
 - New graphics & sounds
 - Local Multiplayer
@@ -15,7 +15,7 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 - Cross-platform
 
 ### Use Case Diagram
-**todo...**
+![use case](https://i.imgur.com/qspnXrR.png)
 
 ### Initial architecture
 Bubble Trouble Remastered will be a native cross platform application.
@@ -66,10 +66,11 @@ The project schedule showing number of iterations, their durations, and expected
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
-**Primary Risks**
-* Going over schedule
-* Lack of weekly resources
-**todo...**
+| Risk  | Probability | Mitigation Strategy |
+| :---  | ------------- | ------------- |
+| Going over schedule  | Content Cell  | Content Cell  |
+| Lack of weekly resources | Content Cell  | Content Cell  |
+| Lack of game resources | Content Cell  | Content Cell  |
 
 ### Software development process
 An indication of the process being followed (if applicable).  
