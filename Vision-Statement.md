@@ -44,16 +44,14 @@ The estimated cost of the project, presented as a range, and an indication of th
 
 | Requirement             | Priority   | Estimated Hours Required  | 
 | :----------------- |:---------:| ------------: | 
-| Updated graphics/sound | 1| Product Owner | 
-| 1 players    | 1 | Team member   | 
-| Save/view high-score | 101105692 | Team member   | 
-| Local multiplayer | 101265321 | Product Owner | 
-
-| Controller mapping | 101082724 | Team member   | 
-| Avatar customization | 101265321 | Product Owner | 
-| Cross-platform | 101105692 | Team member   |
-| Online multiplayer | 101105692 | Team member   |
-
+| Updated graphics/sound | 1| 00:00 | 
+| 1 players    | 1 | 00:00  | 
+| Save/view high-score | 2 | 00:00   | 
+| Avatar customization | 3 | 00:00 | 
+| Local multiplayer | 4 | 00:00 | 
+| Controller mapping | 5 | 00:00 | 
+| Cross-platform | 6 | 00:00 |
+| Online multiplayer | 7 | 00:00 |
 
 ### Assumptions
 * Will use C++ as the programming language
