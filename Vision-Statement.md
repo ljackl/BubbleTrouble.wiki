@@ -17,6 +17,9 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 ### Use Case Diagram
 ![use case](https://i.imgur.com/qspnXrR.png)
 
+### UI Flow Diagram
+![UI Flow ](https://i.imgur.com/qHcjz80.jpg)
+
 ### Initial architecture
 Bubble Trouble Remastered will be a native cross platform application.
 
