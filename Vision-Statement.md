@@ -19,13 +19,11 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 ### Initial architecture
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
 
-### Targeted Problem
+### What problem does the product solve?
 Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
 
-The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
-
-### Assumptions
-...
+### Target Group
+Casual gamers, kids, etc
 
 ## The Project
 ### Team Makeup and Resources
@@ -38,15 +36,32 @@ The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourse
 ### Cost estimation & Funding strategy
 The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.
 
+### Assumptions
+* Will use C++ as the programming language
+* Will use Simple and Fast Multimedia Library ([SFML](www.sfml-dev.org))
+* Will need new graphics
+* Will need new sounds
+
 ### Release plan
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
+**Primary Risks**
+* Going over schedule
+* Lack of weekly resources
 
 ### Software development process
 An indication of the process being followed (if applicable).
 
 ### Communication Plan
-...
+Slack, Trello, Toggl, GitHub
 
+## Business Goals
+### How is the product going to benefit the company?
+The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
+
+### What are the business goals?
+Get exposure
+Find demographics/market
+Get exp in programming, team work
