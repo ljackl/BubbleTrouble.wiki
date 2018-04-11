@@ -66,15 +66,16 @@ The project schedule showing number of iterations, their durations, and expected
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
-| Risk  | Probability | Mitigation Strategy |
-| :---  | ------------- | ------------- |
-| Going over schedule  | Content Cell  | Content Cell  |
-| Lack of weekly resources | Content Cell  | Content Cell  |
-| Lack of game resources | Content Cell  | Content Cell  |
+
+| Risk                     | Probability    | Mitigation Strategy  | 
+| :----------------------- |:--------------:| -------------------: |
+| Going over scheduler     | 70%            | Team member          | 
+| Lack of weekly resources | 60%            | Ensure communication across the whole team  | 
+| Lack of game resources   | 50%            | Purchase or source free game assets  |
+| Clashes with other classes   | 30%        | Ensure communication and organization across whole team |
 
 ### Software development process
-An indication of the process being followed (if applicable).  
-**todo...**
+WaterFall Process - Sarah will do 
 
 ### Communication Plan & Project Tools
 **Communication Tools**
