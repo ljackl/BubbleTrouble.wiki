@@ -5,7 +5,7 @@ Our vision is to create a faithful re-mastering of the classic Miniclip game Bub
 ## The Product
 ### Scope/initial requirements
 Bubble Trouble is a 2D bubble shooter type game. You and optionally one other play have to shoot randomly spawning bubbles and upon being shot will split into two more bubbles and so on until the bubble is gone. If a bubble hits a player they lose. The aim is to get as many points and last as long as possible.
-- Two or 1 player
+- 1 player
 - Controller mapping ability
 - Avatar customization 
 - High score saving
@@ -41,7 +41,19 @@ As time goes on there will be less and less browser support for Adobe Flash. Thi
 
 ### Cost estimation & Funding strategy
 The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.  
-**todo...**
+
+| Requirement             | Priority   | Estimated Hours Required  | 
+| :----------------- |:---------:| ------------: | 
+| Updated graphics/sound | 1| Product Owner | 
+| 1 players    | 1 | Team member   | 
+| Save/view high-score | 101105692 | Team member   | 
+| Local multiplayer | 101265321 | Product Owner | 
+
+| Controller mapping | 101082724 | Team member   | 
+| Avatar customization | 101265321 | Product Owner | 
+| Cross-platform | 101105692 | Team member   |
+| Online multiplayer | 101105692 | Team member   |
+
 
 ### Assumptions
 * Will use C++ as the programming language
@@ -64,8 +76,20 @@ The project schedule showing number of iterations, their durations, and expected
     * Wiki pages completed:
         * Ideas and Extensions
         * Project Planning
-3. Week 
-    * **TODO**
+3. Week 9
+    * Major development on game completed
+        * Base game requirements completed
+        * Client approval
+4. Week 10
+    * Testing
+        * Unit testing of all features completed
+    * Addition of Wish list features
+        * If time is identified wish list features can be developed on 
+5. Week 11
+    * Final testing on game completed
+        * Ensure the addition of wish list features has created no bugs
+    * Deployment of game
+        * Game is ready to be released
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
