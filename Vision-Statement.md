@@ -15,6 +15,7 @@ Bubble Trouble is a 2D bubble shooter type game. You and optionally one other pl
 - Cross-platform
 
 ### Use Case Diagram
+**todo...**
 
 ### Initial architecture
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
@@ -23,7 +24,7 @@ High-level technical architecture being followed, and, if appropriate, any alter
 Adobe Flash is a dying and insecure platform, Bubble Trouble Remastered will be a remastered version of the original game as native application that won't require flash and will be cross-platform. Bubble Trouble Remastered is also playable offline unlike the original which requires the player to be online.
 
 ### Target Group
-Casual gamers, kids, etc
+As time goes on there will be less and less browser support for Adobe Flash. This will lead to many casual gamers, notable high school kids slacking off in class, no longer being able to enjoy classic Miniclip games. Bubble Trouble Remastered is aimed at these demographics, namely casual gamers of all ages who enjoy simple and entertain mini games.
 
 ## The Project
 ### Team Makeup and Resources
@@ -34,7 +35,8 @@ Casual gamers, kids, etc
 | Jack Howarth-Green | 101105692 | Team member   | 00:00          |
 
 ### Cost estimation & Funding strategy
-The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.
+The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.  
+**todo...**
 
 ### Assumptions
 * Will use C++ as the programming language
@@ -43,25 +45,41 @@ The estimated cost of the project, presented as a range, and an indication of th
 * Will need new sounds
 
 ### Release plan
-The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.  
+**todo...**
 
 ### Risks
 A list of the critical project risks, mitigation strategies, and contingency plans.
 **Primary Risks**
 * Going over schedule
 * Lack of weekly resources
+**todo...**
 
 ### Software development process
-An indication of the process being followed (if applicable).
+An indication of the process being followed (if applicable).  
+**todo...**
 
-### Communication Plan
-Slack, Trello, Toggl, GitHub
+### Communication Plan & Project Tools
+**Communication Tools**
+* Slack (for inter-business communication)
+* Trello (task planning)
+* Toggl (time management)
+* Email (formal communication)
+
+**Development Tools**
+* GitHub (repository and artifact management)
+* CLion (C++ IDE on Linux)
+* Visual Studios 2015 (C++ IDE on Windows)
+
+**Communication Guidelines**
+* Regularly check slack for communications
+* Update the Trello board in the moment
+* Diligently use Toggl to log hours
 
 ## Business Goals
 ### How is the product going to benefit the company?
 The benefits for us is having a non-flash Bubble Trouble that we can enjoy ourselves, agile/collaboration development experience and finally code development experience.
 
 ### What are the business goals?
-Get exposure
-Find demographics/market
-Get exp in programming, team work
+Bubble Trouble Remastered is going to be released free of charge, so the aim for our business at this stage is one of gathering exposure. Once we have a sizable fan-base, more lucrative projects can be undertaken. Regardless for now this venture's goals are to branch into new demographics and the casual gaming market.  
+Furthermore, another important goal for the business if for the team to gain experience in programming and working collaboratively as a team using a variety of tools.
