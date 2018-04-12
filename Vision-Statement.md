@@ -42,14 +42,15 @@ As time goes on there will be less and less browser support for Adobe Flash. Thi
 ### Cost estimation & Funding strategy
 | Requirement            | Priority  | Estimated Hours Required  |
 | :--------------------- |:---------:| ------------------------: |
-| Updated graphics/sound | 1         | 00:00                     |
-| 1 players              | 1         | 00:00                     |
-| Save/view high-score   | 2         | 00:00                     |
-| Avatar customization   | 3         | 00:00                     |
-| Local multiplayer      | 4         | 00:00                     |
-| Controller mapping     | 5         | 00:00                     |
-| Cross-platform         | 6         | 00:00                     |
-| Online multiplayer     | 7         | 00:00                     |
+| Base game loop w/ SFML | 1         | 01:00                     |
+| Updated graphics/sound | 1         | 08:00                     |
+| Basic 1 player play    | 1         | 24:00                     |
+| Save/view high-score   | 2         | 04:00                     |
+| Avatar customization   | 3         | 08:00                     |
+| Local multiplayer      | 4         | 24:00                     |
+| Controller mapping     | 5         | 02:00                     |
+| Cross-platform         | 6         | 02:00                     |
+| Online multiplayer     | 7         | 32:00                     |
 
 ### Assumptions
 * Will use C++ as the programming language
