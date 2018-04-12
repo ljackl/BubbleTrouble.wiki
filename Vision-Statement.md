@@ -35,23 +35,21 @@ As time goes on there will be less and less browser support for Adobe Flash. Thi
 ### Team Makeup and Resources
 | Name               | Number    | Role          | Hours Per Week |
 | :----------------- |:---------:| ------------: | :------------: |
-| Patrick Kelley     | 101082724 | Team member   | 00:00          |
-| Sarah Howarth      | 101265321 | Product Owner | 00:00          |
-| Jack Howarth-Green | 101105692 | Team member   | 00:00          |
+| Patrick Kelley     | 101082724 | Team leader   | 04:00 - 06:00  |
+| Sarah Howarth      | 101265321 | Product Owner | 04:00 - 06:00  |
+| Jack Howarth-Green | 101105692 | Team member   | 04:00 - 06:00  |
 
 ### Cost estimation & Funding strategy
-The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.  
-
-| Requirement             | Priority   | Estimated Hours Required  | 
-| :----------------- |:---------:| ------------: | 
-| Updated graphics/sound | 1| 00:00 | 
-| 1 players    | 1 | 00:00  | 
-| Save/view high-score | 2 | 00:00   | 
-| Avatar customization | 3 | 00:00 | 
-| Local multiplayer | 4 | 00:00 | 
-| Controller mapping | 5 | 00:00 | 
-| Cross-platform | 6 | 00:00 |
-| Online multiplayer | 7 | 00:00 |
+| Requirement            | Priority  | Estimated Hours Required  |
+| :--------------------- |:---------:| ------------------------: |
+| Updated graphics/sound | 1         | 00:00                     |
+| 1 players              | 1         | 00:00                     |
+| Save/view high-score   | 2         | 00:00                     |
+| Avatar customization   | 3         | 00:00                     |
+| Local multiplayer      | 4         | 00:00                     |
+| Controller mapping     | 5         | 00:00                     |
+| Cross-platform         | 6         | 00:00                     |
+| Online multiplayer     | 7         | 00:00                     |
 
 ### Assumptions
 * Will use C++ as the programming language
