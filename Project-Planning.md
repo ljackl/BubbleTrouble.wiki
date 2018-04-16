@@ -57,4 +57,6 @@ int myFunc()
 
 
 **Games Programming**  
-...    
+[SFML C++ Tutorial Series](http://www.gamefromscratch.com/page/SFML-CPP-Tutorial-Series.aspx)  
+[Building your first SFML game project](http://gamecodeschool.com/sfml/building-your-first-sfml-game-project/)  
+[Coding a simple Pong game with SFML](http://gamecodeschool.com/sfml/coding-a-simple-pong-game-with-sfml/)  
