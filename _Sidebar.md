@@ -1,4 +1,4 @@
-[Team Details][team]
+[Team Details][team]  
 [Vision Statement][vision]  
 [Gameplay Overview][gameplayO]    
 [Game Screens and Flow][screens]    
