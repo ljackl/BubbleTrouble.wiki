@@ -1,0 +1,1 @@
+Bubble Trouble 2.0 is a remake of the original bubble trouble miniclip game. This remake will feature updated graphics, sounds and improved controls. Players will be tasked with destroying bubbles that double in number but half in size when hit; get a high-score to get your name on the leaderboard!
