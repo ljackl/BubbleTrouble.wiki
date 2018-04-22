@@ -2,7 +2,8 @@
 [Vision Statement][vision]  
 [Gameplay Overview][gameplayO]    
 [Game Screens and Flow][screens]    
-[User Interface][ui]   
+[User Interface][ui]  
+[Gameplay][gameplay]     
 Assets  
 &nbsp;&nbsp;[Audio Assets][audio]  
 &nbsp;&nbsp;[Visual Assets][visual]  
@@ -10,6 +11,7 @@ Assets
 [Features and Functionality][f_f]  
 [Issues & Bugs][func_issues]   
 [Project Planning][project_planning]  
+[Contributions][contributions]  
 
 
 
@@ -24,3 +26,5 @@ Assets
 [f_f]: https://github.com/ljackl/BubbleTrouble/wiki/Features-and-Functionality
 [func_issues]: https://github.com/ljackl/BubbleTrouble/wiki/Issues-and-Bugs
 [project_planning]: https://github.com/ljackl/BubbleTrouble/wiki/Project-Planning
+[gameplay]: https://github.com/ljackl/BubbleTrouble/wiki/Gameplay
+[contributions]: 
