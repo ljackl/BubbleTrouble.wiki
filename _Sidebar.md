@@ -27,4 +27,4 @@ Assets
 [func_issues]: https://github.com/ljackl/BubbleTrouble/wiki/Issues-and-Bugs
 [project_planning]: https://github.com/ljackl/BubbleTrouble/wiki/Project-Planning
 [gameplay]: https://github.com/ljackl/BubbleTrouble/wiki/Gameplay
-[contributions]: 
+[contributions]: https://github.com/ljackl/BubbleTrouble/wiki/Contributions
