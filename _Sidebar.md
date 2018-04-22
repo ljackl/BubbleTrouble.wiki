@@ -10,7 +10,6 @@ Assets
 [Features and Functionality][f_f]  
 [Issues & Bugs][func_issues]   
 [Project Planning][project_planning]  
-[Extension Ideas][eIdeas]
 
 
 
@@ -25,4 +24,3 @@ Assets
 [f_f]: https://github.com/ljackl/BubbleTrouble/wiki/Features-and-Functionality
 [func_issues]: https://github.com/ljackl/BubbleTrouble/wiki/Issues-and-Bugs
 [project_planning]: https://github.com/ljackl/BubbleTrouble/wiki/Project-Planning
-[eIdeas]: https://github.com/ljackl/BubbleTrouble/wiki/Ideas-and-Extensions
