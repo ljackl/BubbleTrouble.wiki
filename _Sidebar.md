@@ -1,20 +1,28 @@
-[Team Details][team]  
-[Vision Statement][vision]  
-[Gameplay Overview][gameplayO]    
-[Game Screens and Flow][screens]    
-[User Interface][ui]  
-[Gameplay][gameplay]     
-Assets  
-&nbsp;&nbsp;[Audio Assets][audio]  
-&nbsp;&nbsp;[Visual Assets][visual]  
-[Project Files][project_files]   
-[Features and Functionality][f_f]  
-[Issues & Bugs][func_issues]   
-[Project Planning][project_planning]  
-[Contributions][contributions]  
+**Project Details**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Team Details][team]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Development Cycle Plan][dev_cycle]  
 
+**Requirements**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Vision Statement][vision]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Features and Functionality][f_f]  
 
+**Design**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Gameplay Overview][gameplayO]    
+&nbsp;&nbsp;&nbsp;&nbsp;[Game Screens and Flow][screens]    
+&nbsp;&nbsp;&nbsp;&nbsp;[User Interface][ui]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Gameplay][gameplay]     
 
+**Project Assets**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Audio Assets][audio]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Visual Assets][visual]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Project Files][project_files]   
+
+**Project Administration**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Issues & Bugs][func_issues]   
+&nbsp;&nbsp;&nbsp;&nbsp;[Project Planning][project_planning]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Contributions][contributions]  
+
+[dev_cycle]: https://github.com/ljackl/BubbleTrouble/wiki/Development-Cycle-Plan
 [team]: https://github.com/ljackl/BubbleTrouble/wiki/Team-Details
 [vision]: https://github.com/ljackl/BubbleTrouble/wiki/Vision-Statement
 [gameplayO]: https://github.com/ljackl/BubbleTrouble/wiki/Gameplay-Overview
