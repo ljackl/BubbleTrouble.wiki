@@ -45,3 +45,18 @@ Create the wiki pages (see MoM) | Jack Howarth-Green
 | Developing game wiki pages    | Sarah Howarth      | 101265321 | 00:43:02    |
 
 Total logged hours: 09:09:17
+
+### Week 7
+
+**Task Allocation**
+
+Task | Team Member
+---- | ---
+Upload project files | Patrick Kelley
+Create contributions page | Sarah Howarth
+Create and develop Resource class | Patrick Kelley
+Create the and develop player class | Jack Howarth-Green
+Create and develop menu class | Patrick Kelley
+Restructure git repo for VS | Jack Howarth-Green
+
+**Hours Logged** `TODO`
