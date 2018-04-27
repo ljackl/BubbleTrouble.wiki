@@ -21,4 +21,4 @@ The chosen development cycle for this project was decided on being Waterfall for
 * Maintenance
 
 ### Waterfall Project Plan
->sarah is doing this
+![Project Plan](https://i.imgur.com/MMbrog1.jpg)
