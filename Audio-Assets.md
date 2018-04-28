@@ -3,5 +3,5 @@
 - Menu music
 - In-Game music
 - Shoot sound effect
-- High score achieved sound effect 
-- button click sound effects 
+- Top High score achieved sound effect 
+- UI button click sound effects 
