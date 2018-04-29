@@ -5,12 +5,12 @@
 
 Task | Team Member
 ---- | ---
-Create Trello board, invite members and add the tasks | Sarah Howarth
-Create the Git repository | Jack Howarth-Green
-Create wiki entry for vision statement | Patrick Kelley
-research C++ gaming libraries | Jack Howarth-Green & Patrick Kelley
 Build the project wiki files | All
 Develop vision statement | All
+Create wiki entry for vision statement | Patrick Kelley
+research C++ gaming libraries | Jack Howarth-Green & Patrick Kelley
+Create the Git repository | Jack Howarth-Green
+Create Trello board, invite members and add the tasks | Sarah Howarth
 
 **Hours Logged**
 
@@ -30,8 +30,8 @@ Task | Team Member
 ---- | ---
 Create the base project files | Patrick Kelley
 Research and discuss the coding standard | Patrick Kelley & Jack Howarth-Green
-Create and develop the Features and Functionality wiki entry | Sarah Howarth
 Create the wiki pages (see MoM) | Jack Howarth-Green
+Create and develop the Features and Functionality wiki entry | Sarah Howarth
 
 **Hours Logged**
 
@@ -53,10 +53,30 @@ Total logged hours: 09:09:17
 Task | Team Member
 ---- | ---
 Upload project files | Patrick Kelley
-Create contributions page | Sarah Howarth
+Create and develop menu class | Patrick Kelley
 Create and develop Resource class | Patrick Kelley
 Create the and develop player class | Jack Howarth-Green
-Create and develop menu class | Patrick Kelley
 Restructure git repo for VS | Jack Howarth-Green
+Create contributions page | Sarah Howarth
+
+**Hours Logged**
+
+| Task                          | Team Member        | Number    | Hours Spent |
+| :---------------------------- | :----------------- |:---------:| :---------: |
+| Create and develop menu class | Patrick Kelley     | 101082724 | 00:59:22    |
+| Administrative                | Patrick Kelley     | 101082724 | 01:07:17    |
+| Developing wiki               | Sarah Howarth      | 101265321 | 00:18:10    |
+
+Total logged hours: 2:24:49
+
+### Week 8
+
+**Task Allocation**
+
+Task | Team Member
+---- | ---
+Create and develop Resource class | Patrick Kelley
+Create the and develop player class | Jack Howarth-Green
+Asset creation/acquisition | Sarah Howarth
 
 **Hours Logged** `TODO`
