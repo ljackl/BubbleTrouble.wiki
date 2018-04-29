@@ -1,6 +1,6 @@
 ## Task / Time Breakdown
 ### Week 5
-
+---
 **Task Allocation**
 
 Task | Team Member
@@ -22,8 +22,19 @@ Create Trello board, invite members and add the tasks | Sarah Howarth
 
 Total logged hours: 2:46:18
 
-### Week 6
+**Tasks Status**
 
+Task | Status
+---- | ---
+Build the project wiki files | Ongoing
+Develop vision statement | Done
+Create wiki entry for vision statement | Done
+research C++ gaming libraries | Done
+Create the Git repository | Done
+Create Trello board, invite members and add the tasks | Done
+
+### Week 6
+---
 **Task Allocation**
 
 Task | Team Member
@@ -46,8 +57,17 @@ Create and develop the Features and Functionality wiki entry | Sarah Howarth
 
 Total logged hours: 09:09:17
 
-### Week 7
+**Tasks Status**
 
+Task | Status
+---- | ---
+Create the base project files | Done
+Research and discuss the coding standard | Done
+Create the wiki pages (see MoM) | Done
+Create and develop the Features and Functionality wiki entry | Done
+
+### Week 7
+---
 **Task Allocation**
 
 Task | Team Member
@@ -69,8 +89,19 @@ Create contributions page | Sarah Howarth
 
 Total logged hours: 2:24:49
 
-### Week 8
+**Tasks Status**
 
+Task | Status
+---- | ---
+Upload project files | Blocked
+Create and develop menu class | Blocked
+Create and develop Resource class | Not Started
+Create the and develop player class | Not Started
+Restructure git repo for VS | Done
+Create contributions page | Done
+
+### Week 8
+---
 **Task Allocation**
 
 Task | Team Member
