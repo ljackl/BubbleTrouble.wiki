@@ -109,5 +109,26 @@ Task | Team Member
 Create and develop Resource class | Patrick Kelley
 Create the and develop player class | Jack Howarth-Green
 Asset creation/acquisition | Sarah Howarth
+**Hours Logged**
 
-**Hours Logged** `TODO`
+| Task                               | Team Member        | Number    | Hours Spent |
+| :--------------------------------- | :----------------- |:---------:| :---------: |
+| Administrative                     | Patrick Kelley     | 101082724 | 00:18:21    |
+| Bubble Mechanics                   | Patrick Kelley     | 101082724 | 01:34:30    |
+| Create and develop menu class      | Patrick Kelley     | 101082724 | 00:04:00    |
+| Create and develop resource class  | Patrick Kelley     | 101082724 | 00:02:42    |
+| Delta time                         | Patrick Kelley     | 101082724 | 00:44:56    |
+| General Development                | Patrick Kelley     | 101082724 | 02:10:10    |
+| Repo cleanup                       | Patrick Kelley     | 101082724 | 00:06:00    |
+| Upload project files               | Patrick Kelley     | 101082724 | 00:22:00    |
+| Asset acquisition and research     | Sarah Howarth      | 101265321 | 00:42:00    |
+
+Total logged hours: 6:04:39
+
+**Tasks Status**
+
+Task | Status
+---- | ---
+Create and develop Resource class | Modified
+Create the and develop player class | Not Started
+Asset creation/acquisition | Started
