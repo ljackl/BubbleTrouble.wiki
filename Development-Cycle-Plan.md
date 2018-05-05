@@ -18,6 +18,7 @@ The chosen development cycle for this project was decided on being Waterfall for
     * [Gameplay](https://github.com/ljackl/BubbleTrouble/wiki/Gameplay)
 * Implementation **(Current stage)**
 * Verification
+* Deployment
 * Maintenance
 
 ### Waterfall Project Plan
