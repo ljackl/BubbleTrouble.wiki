@@ -109,6 +109,7 @@ Task | Team Member
 Create and develop Resource class | Patrick Kelley
 Create the and develop player class | Jack Howarth-Green
 Asset creation/acquisition | Sarah Howarth
+
 **Hours Logged**
 
 | Task                               | Team Member        | Number    | Hours Spent |
@@ -132,3 +133,19 @@ Task | Status
 Create and develop Resource class | Modified
 Create the and develop player class | Not Started
 Asset creation/acquisition | Started
+
+### Week 9
+---
+**Task Allocation**
+
+Task | Team Member
+---- | ---
+Develop TDD | All
+Game play development | Patrick Kelley & Jack Howarth-Green
+Graphical intergration | Patrick Kelley
+Create the and develop player class | Jack Howarth-Green
+Asset creation/acquisition | Sarah Howarth
+
+**Hours Logged** `TODO`
+
+**Tasks Status** `TODO`
