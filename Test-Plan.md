@@ -1,28 +1,27 @@
 ### Test Approach and Strategy 
-|                        | Description               |
-| :--------------------- | ------------------------: |
-| Scope of testing       | 01:00                     |
-| Testing approach       | 08:00                     |
-| Types of tests         | 24:00                     |
-| Testing tools          | 04:00                     |
+|                        | Description                                           |
+| :--------------------- | ----------------------------------------------------: |
+| Scope of testing       | Unit tests and acceptance tests will be carried out   |
+| Testing approach       | White-box and black-box                               |
+| Testing tools          | Nunit and VS test tools                               |
 
 ### Test Specifications
 |                            | Description               |
 | :---------------------     | ------------------------: |
 | Functions to be tested     |   |
-| Functions not to be tested | 08:00                     |
-| Unit Test Cases            | 24:00                     |
-| Acceptance Test Cases      | 04:00                     |
+| Functions not to be tested |                     |
+| Unit Test Cases            |                    |
+| Acceptance Test Cases      |                  |
 
 ### Test Procedure
-|                            | Description               |
-| :---------------------     | ------------------------: |
-| Test case development      | 01:00                     |
-| Test execution             | 08:00                     |
-| Test correction            | 24:00                     |
-| Version control            | 04:00                     |
+|                            | Description                                |
+| :---------------------     | -----------------------------------------: |
+| Test case development      | Unit test cases and Acceptance test case   |
+| Test execution             | Done by                                    |
+| Correction                 | When a defect is found fix and then re-run test |
+| Version control            | Git                                        |
 
 ### Test Tool
-* Tools being used: 
-* Installation and setup:
-* Support and help 
+* Tools being used: Nunit and VS testing tools
+* Installation and setup: Install VS 2017 and then install Nunit through VS Nuget package manager
+* Support and help: http://nunit.org/documentation/
