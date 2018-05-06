@@ -1,6 +1,7 @@
 **Project Details**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Team Details][team]  
 &nbsp;&nbsp;&nbsp;&nbsp;[Development Cycle Plan][dev_cycle]  
+&nbsp;&nbsp;&nbsp;&nbsp;[Requirements Spec][req_spec]  
 
 **Requirements**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Vision Statement][vision]  
@@ -36,3 +37,4 @@
 [project_planning]: https://github.com/ljackl/BubbleTrouble/wiki/Project-Planning
 [gameplay]: https://github.com/ljackl/BubbleTrouble/wiki/Gameplay
 [contributions]: https://github.com/ljackl/BubbleTrouble/wiki/Contributions
+[req_spec]: https://github.com/ljackl/BubbleTrouble/wiki/Requirements-Specification
