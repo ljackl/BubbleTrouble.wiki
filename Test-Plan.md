@@ -5,14 +5,6 @@
 | Testing approach       | White-box and black-box                                    |
 | Testing tools          | Nunit and VS test tools (Windows), Catch and CLion (Linux) |
 
-### Test Specifications
-|                            | Description               |
-| :---------------------     | ------------------------: |
-| Functions to be tested     |   |
-| Functions not to be tested |                     |
-| Unit Test Cases            |                    |
-| Acceptance Test Cases      |                  |
-
 ### Test Procedure
 |                            | Description                                     |
 | :---------------------     | ----------------------------------------------: |
