@@ -15,6 +15,7 @@
 
 **Testing**     
 &nbsp;&nbsp;&nbsp;&nbsp;[Test Plan][testPlan]
+&nbsp;&nbsp;&nbsp;&nbsp;[Test Specification][testSpec]
 
 **Project Assets**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Audio Assets][audio]  
@@ -42,3 +43,4 @@
 [contributions]: https://github.com/ljackl/BubbleTrouble/wiki/Contributions
 [req_spec]: https://github.com/ljackl/BubbleTrouble/wiki/Requirements-Specification
 [testPlan]: https://github.com/ljackl/BubbleTrouble/wiki/Test-Plan
+[testSpec]: https://github.com/ljackl/BubbleTrouble/wiki/Test-Specification
