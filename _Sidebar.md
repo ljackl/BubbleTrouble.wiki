@@ -14,7 +14,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Gameplay][gameplay]  
 
 **Testing**     
-&nbsp;&nbsp;&nbsp;&nbsp;[Test Plan][testPlan]
+&nbsp;&nbsp;&nbsp;&nbsp;[Test Plan][testPlan]  
 &nbsp;&nbsp;&nbsp;&nbsp;[Test Specification][testSpec]
 
 **Project Assets**  
