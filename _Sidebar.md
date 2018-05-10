@@ -11,7 +11,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Gameplay Overview][gameplayO]    
 &nbsp;&nbsp;&nbsp;&nbsp;[Game Screens and Flow][screens]    
 &nbsp;&nbsp;&nbsp;&nbsp;[User Interface][ui]  
-&nbsp;&nbsp;&nbsp;&nbsp;[Gameplay][gameplay]     
+&nbsp;&nbsp;&nbsp;&nbsp;[Gameplay][gameplay]  
+
+**Testing**     
+&nbsp;&nbsp;&nbsp;&nbsp;[Test Plan][testPlan]
 
 **Project Assets**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Audio Assets][audio]  
@@ -38,3 +41,4 @@
 [gameplay]: https://github.com/ljackl/BubbleTrouble/wiki/Gameplay
 [contributions]: https://github.com/ljackl/BubbleTrouble/wiki/Contributions
 [req_spec]: https://github.com/ljackl/BubbleTrouble/wiki/Requirements-Specification
+[testPlan]: https://github.com/ljackl/BubbleTrouble/wiki/Test-Plan
