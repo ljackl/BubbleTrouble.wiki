@@ -146,6 +146,47 @@ Graphical intergration | Patrick Kelley
 Create the and develop player class | Jack Howarth-Green
 Asset creation/acquisition | Sarah Howarth
 
+**Hours Logged**
+
+| Task                           | Team Member        | Number    | Hours Spent |
+| :----------------------------- | :----------------- |:---------:| :---------: |
+| Administrative                 | Patrick Kelley     | 101082724 | 00:24:29    |
+| Audio implementation           | Patrick Kelley     | 101082724 | 00:47:20    |
+| Bubble hit mechanics           | Patrick Kelley     | 101082724 | 02:57:42    |
+| Font refactoring               | Patrick Kelley     | 101082724 | 00:12:18    |
+| Game play graphics             | Patrick Kelley     | 101082724 | 00:40:29    |
+| Graphical merging              | Patrick Kelley     | 101082724 | 02:27:54    |
+| player-mechanics               | Patrick Kelley     | 101082724 | 00:59:00    |
+| Refactoring                    | Patrick Kelley     | 101082724 | 02:36:44    |
+| Repo cleanup                   | Patrick Kelley     | 101265321 | 00:08:23    |
+| Unit Testing                   | Patrick Kelley     | 101265321 | 01:00:43    |
+| Asset acquisition              | Sarah Howarth      | 101265321 | 00:11:02    |
+| presentation prep and doc work | Sarah Howarth      | 101265321 | 00:20:00    |
+| Test Design - Unit test cases  | Sarah Howarth      | 101265321 | 00:59:57    |
+| Test Planning                  | Sarah Howarth      | 101265321 | 00:32:01    |
+| Wiki                           | Sarah Howarth      | 101265321 | 00:06:18    |
+
+Total logged hours: 14:24:20
+
+**Tasks Status**
+
+Task | Status
+---- | ---
+Develop TDD | Done (Linux Only)
+Game play development | Done
+Graphical intergration | Done
+Create the and develop player class | Done
+Asset creation/acquisition | Done
+
+### Week 10
+---
+**Task Allocation**
+
+Task | Team Member
+---- | ---
+Presentation Prep | All
+General Development | Patrick Kelley & Jack Howarth-Green
+
 **Hours Logged** `TODO`
 
 **Tasks Status** `TODO`
