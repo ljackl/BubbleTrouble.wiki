@@ -209,7 +209,7 @@ Task | Status
 Presentation Prep | Started
 General Development | Ongoing
 
-### Week 11
+### Week 11 (FINAL)
 ---
 **Task Allocation**
 
