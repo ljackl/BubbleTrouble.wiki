@@ -187,6 +187,36 @@ Task | Team Member
 Presentation Prep | All
 General Development | Patrick Kelley & Jack Howarth-Green
 
-**Hours Logged** `TODO`
+**Hours Logged**
 
-**Tasks Status** `TODO`
+| Task                           | Team Member        | Number    | Hours Spent |
+| :----------------------------- | :----------------- |:---------:| :---------: |
+| Administrative                 | Patrick Kelley     | 101082724 | 00:12:15    |
+| Animated player                | Patrick Kelley     | 101082724 | 00:44:35    |
+| Branch merging                 | Patrick Kelley     | 101082724 | 00:19:51    |
+| Further gameplay + texturing   | Patrick Kelley     | 101082724 | 02:03:05    |
+| Further mechanics merging      | Patrick Kelley     | 101082724 | 01:42:45    |
+| Commit Windows VS Solution     | Jack Howarth-Green | 101265321 | 00:18:12    |
+| Create Credits GameState       | Jack Howarth-Green | 101265321 | 01:16:01    |
+| Update bubble pop              | Jack Howarth-Green | 101265321 | 00:37:36    |
+
+Total logged hours: 7:14:20
+
+**Tasks Status**
+
+Task | Status
+---- | ---
+Presentation Prep | Started
+General Development | Ongoing
+
+### Week 11
+---
+**Task Allocation**
+
+Task | Team Member
+---- | ---
+Presentation Prep | All
+
+**Hours Logged** `todo`
+
+**Tasks Status** `todo`
